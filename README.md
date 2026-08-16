@@ -10,6 +10,11 @@ Playwright is not included. Markdown, review, Gemini heroes, and S3 still work.
 
 <img width="900" height="539" alt="image" src="https://github.com/user-attachments/assets/864fda30-580f-4b9c-b6e2-45ad451f8aa2" />
 
+<img width="882" height="597" alt="image" src="https://github.com/user-attachments/assets/98115c34-5c57-486b-bfcb-73f4b991a105" />
+
+<img width="888" height="504" alt="image" src="https://github.com/user-attachments/assets/dc93a812-909c-4f3f-870e-df1aa3017d16" />
+
+
 Check the results at [Clip Sonar Blog](https://clipsonar.com/blog)
 
 ## Requirements
