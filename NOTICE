@@ -1,0 +1,8 @@
+blog-writer-skill-for-cursor is a Cursor port of AgriciDaniel/claude-blog (MIT).
+
+Upstream: https://github.com/AgriciDaniel/claude-blog
+Upstream copyright: Copyright (c) 2025-2026 AgriciDaniel
+
+This tree adds a Cursor install path, a Gemini+S3 image helper, and
+path remapping from ~/.claude to ~/.cursor. Upstream skill methodology
+is otherwise unchanged.
