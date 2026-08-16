@@ -6,6 +6,12 @@ Gives Cursor a `/blog` skill suite: write, rewrite, analyze, brief, outline, SEO
 
 Playwright is not included. Markdown, review, Gemini heroes, and S3 still work.
 
+<img width="890" height="348" alt="image" src="https://github.com/user-attachments/assets/a6d6fdf6-43d9-4798-afaf-d74277be4588" />
+
+<img width="900" height="539" alt="image" src="https://github.com/user-attachments/assets/864fda30-580f-4b9c-b6e2-45ad451f8aa2" />
+
+Check the results at [Clip Sonar Blog](https://clipsonar.com/blog)
+
 ## Requirements
 
 - [Cursor](https://cursor.com)
